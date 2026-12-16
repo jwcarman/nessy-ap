@@ -16,7 +16,7 @@
 
 site_name: Nessy AP
 site_description: An accounts-payable exception desk built on Nessy, with the controls, trust boundaries and evaluation an enterprise needs.
-site_url: https://jwcarman.github.io/nessy-ap/
+site_url: https://jwcarman.org/nessy-ap/
 repo_url: https://github.com/jwcarman/nessy-ap
 repo_name: jwcarman/nessy-ap
 edit_uri: edit/main/docs/

@@ -8,7 +8,7 @@ DMN decision tables (Apache KIE) settle each exception that a rule can settle; t
 only the cases that no rule settles. Why: [Stay deterministic as long as you
 can](docs/deterministic-first.md).
 
-Documentation: <https://jwcarman.github.io/nessy-ap/> (sources in `docs/`; build with
+Documentation: <https://jwcarman.org/nessy-ap/> (sources in `docs/`; build with
 `python3 -m mkdocs serve`). How it works, with diagrams and every control:
 [`docs/system.md`](docs/system.md). How it was evaluated, and what the runs found:
 [`docs/evaluation/`](docs/evaluation/index.md). What each library was like to use:
