@@ -40,7 +40,7 @@ import nothing from Occlude.
   production. For development, `scripts/dev-secrets.sh` writes random values to a `.env` file
   that git ignores, and the tests generate their own.
 - **It has its own tables in the desk's database, and it never joins the desk's transactions.**
-  This is deliberate (see [its limits](https://jwcarman.github.io/occlude/limits/)): the record
+  This is deliberate (see [its limits](https://jwcarman.org/occlude/limits/)): the record
   is evidence, and evidence must not roll back with the caller. The cost is an orphan value when
   the mail route rolls back. The value is encrypted and nothing refers to it.
 - **It pins Jackson ahead of Spring Boot.** Occlude builds on Jackson 3.1.7 for three CVEs in
@@ -111,7 +111,7 @@ the desk now logs `DECLINED` as information and every other reason as a warning.
 
 ## Where Occlude cannot help
 
-Occlude's [limits page](https://jwcarman.github.io/occlude/limits/) says that a function handed
+Occlude's [limits page](https://jwcarman.org/occlude/limits/) says that a function handed
 plaintext to compute with has leaked it if it also writes it somewhere. The quarantined reader is
 such a function. It is a Nessy direct harness, and Nessy stores each turn's input, so the text of
 every reply is also in Nessy's history. We keep that history on purpose, because an auditor must
